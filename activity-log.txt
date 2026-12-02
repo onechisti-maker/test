@@ -3,3 +3,4 @@
 2026-12-02 16:36:04 refresh naming 12449
 2026-12-02 19:10:02 fix outline slightly 3058
 2026-12-02 22:22:00 tidy wording 3390
+2026-12-03 03:06:05 revise cache again 2644
