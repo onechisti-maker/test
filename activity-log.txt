@@ -18,3 +18,4 @@
 2026-12-04 12:03:54 polish descriptions for consistency 4635
 2026-12-04 15:12:25 fix paths again 25104
 2026-12-04 17:01:42 review layout for clarity 31134
+2026-12-04 18:06:26 tweak layout 15654
